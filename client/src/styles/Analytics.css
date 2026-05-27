@@ -1,0 +1,27 @@
+.analytics-layout{
+  display:flex;
+  min-height:100vh;
+  background:#f1f5f9;
+}
+
+.analytics-content{
+  flex:1;
+  padding:30px;
+}
+
+.analytics-content h1{
+  margin-bottom:30px;
+}
+
+.charts{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(400px,1fr));
+  gap:20px;
+}
+
+.chart-card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}

@@ -1,0 +1,88 @@
+.menu-layout{
+  display:flex;
+  min-height:100vh;
+  background:#f1f5f9;
+}
+
+.menu-content{
+  flex:1;
+  padding:30px;
+}
+
+.menu-content h1{
+  margin-bottom:30px;
+  color:#0f172a;
+}
+
+.weekly-grid{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(320px,1fr));
+  gap:25px;
+}
+
+.weekly-card{
+  background:white;
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.weekly-card:hover{
+  transform:translateY(-5px);
+}
+
+.weekly-card h2{
+  margin-bottom:20px;
+  color:#2563eb;
+}
+
+.meal-box{
+  padding:15px;
+  border-radius:14px;
+  margin-bottom:15px;
+}
+
+.breakfast{
+  background:#fef3c7;
+}
+
+.lunch{
+  background:#dbeafe;
+}
+
+.dinner{
+  background:#dcfce7;
+}
+
+.meal-box h3{
+  margin-bottom:8px;
+}
+
+.meal-box p{
+  color:#475569;
+}
+
+.weekly-card button{
+  width:100%;
+  padding:14px;
+  border:none;
+  background:#2563eb;
+  color:white;
+  border-radius:12px;
+  cursor:pointer;
+  margin-top:10px;
+  font-size:16px;
+}
+
+.weekly-card button:hover{
+  background:#1d4ed8;
+}
+
+@media(max-width:768px){
+
+  .menu-content{
+    padding:20px;
+  }
+}

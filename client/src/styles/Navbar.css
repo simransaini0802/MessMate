@@ -1,0 +1,27 @@
+.navbar{
+  background:white;
+  padding:20px 30px;
+  border-radius:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.navbar h2{
+  color:#0f172a;
+}
+
+.navbar p{
+  color:#64748b;
+  margin-top:5px;
+}
+
+.navbar-profile img{
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid #2563eb;
+}

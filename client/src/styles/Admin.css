@@ -1,0 +1,82 @@
+.admin-layout{
+  display:flex;
+  min-height:100vh;
+  background:#f1f5f9;
+}
+
+.admin-content{
+  flex:1;
+  padding:30px;
+}
+
+.admin-content h1{
+  margin-bottom:30px;
+}
+
+.admin-grid{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:25px;
+}
+
+.admin-card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.admin-card h2{
+  margin-bottom:25px;
+}
+
+.admin-card form{
+  display:flex;
+  flex-direction:column;
+}
+
+.admin-card input,
+.admin-card textarea,
+.admin-card select{
+  margin-bottom:20px;
+  padding:15px;
+  border-radius:12px;
+  border:1px solid #ddd;
+}
+
+.admin-card textarea{
+  height:120px;
+}
+
+.admin-card button{
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:#2563eb;
+  color:white;
+  cursor:pointer;
+}
+
+.analytics-box{
+  background:#f8fafc;
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:20px;
+}
+
+.analytics-box h3{
+  margin-bottom:10px;
+}
+
+.analytics-box p{
+  font-size:28px;
+  color:#2563eb;
+  font-weight:bold;
+}
+
+@media(max-width:900px){
+
+  .admin-grid{
+    grid-template-columns:1fr;
+  }
+}
